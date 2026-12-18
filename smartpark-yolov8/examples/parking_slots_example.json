@@ -1,0 +1,9 @@
+{
+  "_comment": "Parking-slot polygons in pixel coordinates of the input frame. Draw one polygon per space (4 corners, clockwise). Used by detect.py --slots for occupancy counting.",
+  "frame_size": [1280, 720],
+  "slots": [
+    {"id": "A1", "polygon": [[100, 400], [260, 400], [260, 650], [100, 650]]},
+    {"id": "A2", "polygon": [[280, 400], [440, 400], [440, 650], [280, 650]]},
+    {"id": "A3", "polygon": [[460, 400], [620, 400], [620, 650], [460, 650]]}
+  ]
+}
