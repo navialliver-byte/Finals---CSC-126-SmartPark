@@ -1,6 +1,0 @@
-# SmartPark YOLOv8 - code snippet requirements (Python 3.10+)
-ultralytics>=8.3      # YOLOv8 training, validation and inference
-torch>=2.2            # install the CUDA build from pytorch.org if you have an NVIDIA GPU
-opencv-python>=4.9    # video I/O and drawing
-numpy>=1.26
-PyYAML>=6.0
